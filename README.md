@@ -1,4 +1,4 @@
-# VMware vSphere vCenter Monitoring — Telegraf + InfluxDB 2 + Grafana
+# VMware vSphere vCenter Monitoring — Telegraf/InfluxDB 2 + Grafana
 
 A step-by-step guide for collecting vCenter performance metrics with **Telegraf**, storing them in **InfluxDB 2**, and visualizing them in an existing **Grafana** instance.
 
