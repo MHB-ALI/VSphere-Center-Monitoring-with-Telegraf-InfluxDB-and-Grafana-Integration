@@ -274,9 +274,7 @@ Then add the data source in Grafana:
    - **HTTP Method:** `GET`
    - **Min time interval:** `10s` (match the Telegraf agent interval)
    - **Max series:** `1000`
-4. Click **Save & Test**. A successful connection reports the measurements found in the bucket:
-
-![Grafana InfluxDB data source working — 18 measurements found](images/grafana-datasource-success.jpeg)
+4. Click **Save & Test**. A successful connection reports the measurements found in the bucket
 
 5. Build a dashboard, or import a community vSphere dashboard from the InfluxData integration page linked above.
 
